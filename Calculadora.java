@@ -25,7 +25,7 @@ public class Calculadora {
 
     public static double convertToDouble(String value)
         throws IllegalArgumentException {
-        if (!isDigit(value) || value.isEmpty()) {
+        if (!isDigit(value) || value.isEmpty() || value == null) {
             throw new IllegalArgumentException(
                 "Valor de entrada não é um número"
             );
