@@ -23,8 +23,6 @@ public class Calculadora {
         return true;
     }
 
-    public String replace(String value, char digit) {}
-
     public static double convertToDouble(String value)
         throws IllegalArgumentException {
         if (!isDigit(value) || value.isEmpty()) {
